@@ -11,10 +11,11 @@
 | ------------------------------------------------------------ | -------- | ---- | ----------- | ------------------------------------------------------------ |
 | [qgis_3.16_windows_x64.7z](https://github.com/Zoulei-CSU/My_QGIS_Build/releases/download/v0.1/qgis_3.16_windows_x64.7z) | 3.16 LTS | 45M  | Win64       | 无Python。                                                   |
 | [qgis_3.34_python_windows_x64.7z](https://github.com/Zoulei-CSU/My_QGIS_Build/releases/download/v0.1/qgis_3.34_python_windows_x64.7z) | 3.34 LTS | 88M  | Win64       | 带Python，支持插件。                                         |
-| [qgis_3.16_linux_glibc2.17_amd64.AppImage](https://github.com/Zoulei-CSU/My_QGIS_Build/releases/download/v0.1/qgis_3.16_linux_glibc2.17_amd64.AppImage) | 3.16 LTS | 95M  | Linux x64   | 无Python。GLIBC版本2.17，支持Centos 7这种老系统，新系统建议用2.28的。 |
+| [qgis_3.16_linux_glibc2.17_amd64.AppImage](https://github.com/Zoulei-CSU/My_QGIS_Build/releases/download/v0.1/qgis_3.16_linux_glibc2.17_amd64.AppImage) | 3.16 LTS | 95M  | Linux x64   | 无Python。GLIBC版本2.17，支持Centos 7这种老系统，新系统建议用2.28或2.41的。 |
 | [qgis_3.16_linux_glibc2.28_x86_64.AppImage](./download/v0.1/qgis_3.16_linux_glibc2.28_x86_64.AppImage) | 3.16 LTS | 104M | Linux x64   | 无Python。GLIBC版本>=2.28。                                  |
 | [qgis_3.28_python_linux_glibc2.28_x86_64.AppImage](https://github.com/Zoulei-CSU/My_QGIS_Build/releases/download/v0.1/qgis_3.28_python_linux_glibc2.28_x86_64.AppImage) | 3.28 LTS | 186M | Linux x64   | 带Python，支持插件。GLIBC版本>=2.28。                        |
 | [qgis_3.16_linux_glibc2.28_aarch64.AppImage](https://github.com/Zoulei-CSU/My_QGIS_Build/releases/download/v0.1/qgis_3.16_linux_glibc2.28_aarch64.AppImage) | 3.16 LTS | 89M  | Linux Arm64 | 无Python。GLIBC版本>=2.28。aarch64架构。                     |
+| [qgis_3.34_python_linux_glibc2.41_x86_64.tar.xz](https://github.com/Zoulei-CSU/My_QGIS_Build/releases/download/v0.1/qgis_3.34_python_linux_glibc2.41_x86_64.tar.xz) | 3.34 LTS | 153M  | Linux x64 | 带Python，支持插件。GLIBC版本>=2.41。适配新系统，绿色解压即用。|
 
 说明：
 
